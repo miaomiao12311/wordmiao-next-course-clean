@@ -1,0 +1,28 @@
+# 运行时数据（学生进度、缓存）—— 永远不进仓库
+data/
+*.json.bak-*
+*.bak
+
+# Node
+node_modules/
+
+# 部署脚本（含凭据）
+_deploy.ps1
+deploy-tools/
+deploy/
+clouddeploy/
+pull-live-*
+
+# 旧版/损坏的页面
+teacher.html
+_v7.js
+migrate-cloud.js
+backup.sh
+*.html.zh-bak-*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vs/
+.vscode/
+*.swp

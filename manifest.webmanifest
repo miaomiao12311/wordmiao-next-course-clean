@@ -1,0 +1,14 @@
+{
+  "name": "单词复习站",
+  "short_name": "背单词",
+  "description": "大学英语单词复习与学习进度同步",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f2fb",
+  "theme_color": "#5a6cf0",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
